@@ -1,0 +1,3 @@
+export type Scan = { ok?: boolean; angles?: number[]; dist?: (number|null)[]; sectors?: number[]; front_mm?: number|null; open_deg?: number; nearest_deg?: number; nearest_mm?: number|null; state?: string; duty?: number };
+export type Sensors = { type?: string; dist?: number|null; accel?: number[]; gyro?: number[]; yaw?: number; tilt?: number; lifted?: boolean; line?: {ok?:boolean;mask?:number|string;pos?:number|null;kind?:string;n?:number;values?:number[];calibrated?:boolean}; scan?: Scan; mode?: string; flags?: string[]; src?: string; [key:string]: unknown };
+export type Brain = { mood?: string; memory_size?: number; [key:string]: unknown };
